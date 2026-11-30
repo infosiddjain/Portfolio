@@ -390,7 +390,10 @@ export const projects: readonly Project[] = [
     kind: "game",
     role: "Game Developer",
     tools: ["React", "WebSockets", "TypeScript"],
-    links: { web: "https://ludo-web-snowy.vercel.app/" },
+    links: {
+      web: "https://ludo-web-snowy.vercel.app/",
+      playStore: "https://play.google.com/store/apps/details?id=com.ludomasti",
+    },
     image: "/projects/ludo-masti.jpg",
   },
   {
