@@ -33,7 +33,7 @@ export async function POST(req: Request) {
     console.error(error);
     return NextResponse.json(
       { success: false, message: "Email failed to send" },
-      { status: 500 }
+      { status: 500 },
     );
   }
 }

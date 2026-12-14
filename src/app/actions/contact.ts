@@ -1,6 +1,10 @@
 "use server";
 
-import { type ContactErrors, type ContactField, validateContact } from "@/lib/contactValidation";
+import {
+  type ContactErrors,
+  type ContactField,
+  validateContact,
+} from "@/lib/contactValidation";
 
 const CONTACT_FORM_ENDPOINT = "https://hub-form.vercel.app/api/f/ASLiajwxMe9e";
 
@@ -19,14 +23,18 @@ export type ContactResult =
 
 // Runs on the server so the HubForm secret key never reaches the browser.
 export async function sendContact(
-  payload: ContactPayload
+  payload: ContactPayload,
 ): Promise<ContactResult> {
   // Spam trap filled in: pretend it worked so bots don't retry.
   if (payload._gotcha) return { ok: true };
 
   const fieldErrors = validateContact(payload);
   if (Object.keys(fieldErrors).length > 0) {
-    return { ok: false, error: "Please fix the highlighted fields.", fieldErrors };
+    return {
+      ok: false,
+      error: "Please fix the highlighted fields.",
+      fieldErrors,
+    };
   }
 
   // HUBFORM_SECRET_KEY is the name HubForm's dashboard uses; HUB_FORM_KEY is the older name.
@@ -58,7 +66,8 @@ export async function sendContact(
 
     // HubForm codes we can explain better than the raw message.
     if (data?.code === "duplicate_email") {
-      const error = "You've already sent a message from this email — I'll reply soon.";
+      const error =
+        "You've already sent a message from this email — I'll reply soon.";
       return { ok: false, error, fieldErrors: { email: error } };
     }
 
@@ -71,7 +80,10 @@ export async function sendContact(
         fieldErrors: field ? { [field]: data.error } : undefined,
       };
     }
-    return { ok: false, error: "Couldn't send your message. Please try again." };
+    return {
+      ok: false,
+      error: "Couldn't send your message. Please try again.",
+    };
   } catch (err) {
     console.error(err);
     return {

@@ -49,7 +49,14 @@ export interface Project {
  * Case studies shown in "Selected work", in order. Client work leads —
  * visitors want proof you've built for someone like them.
  */
-export const FEATURED_IDS = ["gamerun", "sahej-health", "dil-ki-bhakti", "krishna-transport", "snakepad", "hub-form"] as const;
+export const FEATURED_IDS = [
+  "gamerun",
+  "sahej-health",
+  "dil-ki-bhakti",
+  "krishna-transport",
+  "snakepad",
+  "hub-form",
+] as const;
 
 /** Google Play developer page — every published app lives here. */
 export const PLAY_DEVELOPER_URL =
@@ -71,11 +78,15 @@ export const projects: readonly Project[] = [
     tools: ["React Native", "Next.js", "TypeScript", "AI Video Analysis"],
     links: {
       web: "https://gamerun.ai/",
-      playStore: "https://play.google.com/store/apps/details?id=com.gamerun.app",
+      playStore:
+        "https://play.google.com/store/apps/details?id=com.gamerun.app",
     },
     image: "/projects/gamerun.jpg",
     results: [
-      { value: "40+", label: "organisations using it, incl. Duke & Stanford coaches" },
+      {
+        value: "40+",
+        label: "organisations using it, incl. Duke & Stanford coaches",
+      },
       { value: "USA Baseball", label: "scouts on the platform" },
     ],
     icon: "/projects/icons/gamerun.png",
@@ -97,7 +108,10 @@ export const projects: readonly Project[] = [
     },
     results: [
       { value: "App Store", label: "live on iOS for Completum Health, USA" },
-      { value: "Type 2", label: "diabetes care — tracking, onboarding & reminders" },
+      {
+        value: "Type 2",
+        label: "diabetes care — tracking, onboarding & reminders",
+      },
     ],
     icon: "/projects/icons/sahej.png",
     accent: "#9f1d45",
@@ -119,7 +133,10 @@ export const projects: readonly Project[] = [
     image: "/projects/krishna-transport.jpg",
     results: [
       { value: "1-tap", label: "WhatsApp enquiries + HubSpot lead capture" },
-      { value: "Delhi NCR", label: "service pages built for local Google search" },
+      {
+        value: "Delhi NCR",
+        label: "service pages built for local Google search",
+      },
     ],
   },
   {
@@ -152,7 +169,8 @@ export const projects: readonly Project[] = [
     tools: ["Next.js", "MongoDB", "React Native", "TypeScript"],
     links: {
       web: "https://www.dilkibhakti.online/",
-      playStore: "https://play.google.com/store/apps/details?id=com.dilkibhaktiapp",
+      playStore:
+        "https://play.google.com/store/apps/details?id=com.dilkibhaktiapp",
     },
     image: "/projects/dilkibhakti.jpg",
     results: [
@@ -211,7 +229,8 @@ export const projects: readonly Project[] = [
     tools: ["React Native", "Next.js", "TypeScript"],
     links: {
       web: "https://calculator-zip-web.vercel.app/",
-      playStore: "https://play.google.com/store/apps/details?id=com.calculatorzip",
+      playStore:
+        "https://play.google.com/store/apps/details?id=com.calculatorzip",
     },
     image: "/projects/calculator-zip.jpg",
     icon: "/projects/icons/calculator-zip.png",
@@ -229,7 +248,8 @@ export const projects: readonly Project[] = [
     tools: ["React Native", "Next.js", "TypeScript"],
     links: {
       web: "https://qrvault-web.vercel.app/",
-      playStore: "https://play.google.com/store/apps/details?id=com.qrvault.com",
+      playStore:
+        "https://play.google.com/store/apps/details?id=com.qrvault.com",
     },
     image: "/projects/qrvault.jpg",
     icon: "/projects/icons/qrvault.png",
@@ -247,7 +267,8 @@ export const projects: readonly Project[] = [
     tools: ["React Native", "Next.js", "TypeScript"],
     links: {
       web: "https://silent-reminder-web.vercel.app/",
-      playStore: "https://play.google.com/store/apps/details?id=com.silentreminder",
+      playStore:
+        "https://play.google.com/store/apps/details?id=com.silentreminder",
     },
     image: "/projects/silent-reminder.jpg",
     icon: "/projects/icons/silent-reminder.png",
@@ -265,7 +286,8 @@ export const projects: readonly Project[] = [
     tools: ["React Native", "Next.js", "TypeScript"],
     links: {
       web: "https://english-offline-web.vercel.app/",
-      playStore: "https://play.google.com/store/apps/details?id=englishoffline.com",
+      playStore:
+        "https://play.google.com/store/apps/details?id=englishoffline.com",
     },
     image: "/projects/english-offline.jpg",
     icon: "/projects/icons/english-offline.png",
@@ -333,7 +355,8 @@ export const projects: readonly Project[] = [
     tools: ["React Native", "Next.js", "WebSockets", "Node.js"],
     links: {
       web: "https://snake-ladder-web-one.vercel.app/",
-      playStore: "https://play.google.com/store/apps/details?id=com.infosiddjain.snakepad",
+      playStore:
+        "https://play.google.com/store/apps/details?id=com.infosiddjain.snakepad",
     },
     image: "/projects/snakepad.jpg",
     results: [
@@ -355,7 +378,8 @@ export const projects: readonly Project[] = [
     tools: ["React Native", "Next.js", "TypeScript"],
     links: {
       web: "https://math-adventure-web.vercel.app/",
-      playStore: "https://play.google.com/store/apps/details?id=com.mathadvancer",
+      playStore:
+        "https://play.google.com/store/apps/details?id=com.mathadvancer",
     },
     image: "/projects/math-adventure.jpg",
     icon: "/projects/icons/math-adventure.png",
@@ -419,10 +443,12 @@ export const projects: readonly Project[] = [
       "Six bite-sized games across brain, arcade and word categories, a daily challenge, stars and XP — playable offline and right in the browser.",
     category: "product",
     kind: "game",
-    status: "coming-soon",
     role: "Game Developer",
     tools: ["React Native", "Next.js", "TypeScript"],
-    links: { web: "https://fruit-fiesta-web.vercel.app/" },
+    links: {
+      web: "https://fruit-fiesta-web.vercel.app/",
+      playStore: "https://play.google.com/store/apps/details?id=com.fruitfiesta.game",
+    },
     image: "/projects/fruit-fiesta.jpg",
   },
   {
@@ -551,7 +577,8 @@ export const projects: readonly Project[] = [
     tools: ["React Native", "Next.js", "TypeScript"],
     links: {
       web: "https://expense-web-orpin.vercel.app/",
-      playStore: "https://play.google.com/store/apps/details?id=com.expensetrackermanager",
+      playStore:
+        "https://play.google.com/store/apps/details?id=com.expensetrackermanager",
     },
     image: "/projects/expense.jpg",
     icon: "/projects/icons/expense.png",

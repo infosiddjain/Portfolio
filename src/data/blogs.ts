@@ -22,7 +22,7 @@ export const blogs: Blog[] = [
     comments: 5,
 
     imageSrc: `https://picsum.photos/600/400?random=${Math.floor(
-      Math.random() * 1000
+      Math.random() * 1000,
     )}`,
   },
   {
@@ -35,7 +35,7 @@ export const blogs: Blog[] = [
     likes: 22,
 
     imageSrc: `https://picsum.photos/600/400?random=${Math.floor(
-      Math.random() * 1000
+      Math.random() * 1000,
     )}`,
   },
   {
@@ -48,7 +48,7 @@ export const blogs: Blog[] = [
     likes: 18,
 
     imageSrc: `https://picsum.photos/600/400?random=${Math.floor(
-      Math.random() * 1000
+      Math.random() * 1000,
     )}`,
   },
   {
@@ -61,7 +61,7 @@ export const blogs: Blog[] = [
     likes: 15,
 
     imageSrc: `https://picsum.photos/600/400?random=${Math.floor(
-      Math.random() * 1000
+      Math.random() * 1000,
     )}`,
   },
   {
@@ -74,7 +74,7 @@ export const blogs: Blog[] = [
     likes: 20,
 
     imageSrc: `https://picsum.photos/600/400?random=${Math.floor(
-      Math.random() * 1000
+      Math.random() * 1000,
     )}`,
   },
   {
@@ -88,7 +88,7 @@ export const blogs: Blog[] = [
     comments: 2,
 
     imageSrc: `https://picsum.photos/600/400?random=${Math.floor(
-      Math.random() * 1000
+      Math.random() * 1000,
     )}`,
   },
   {

@@ -23,7 +23,9 @@ export default function BlogPage() {
         <div className="">
           <div className="flex justify-center my-5 lg:py-8">
             <div className="flex items-center">
-              <h1 className="font-display text-3xl font-bold text-ink md:text-4xl">Notes & articles</h1>
+              <h1 className="font-display text-3xl font-bold text-ink md:text-4xl">
+                Notes & articles
+              </h1>
             </div>
           </div>
 

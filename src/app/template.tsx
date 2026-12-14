@@ -30,7 +30,11 @@ export default function Template({ children }: { children: React.ReactNode }) {
         animate={{ scaleY: 0 }}
         transition={{ duration: 0.75, ease: EASE, delay: 0.05 }}
       />
-      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.6, delay: 0.15 }}>
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.6, delay: 0.15 }}
+      >
         {children}
       </motion.div>
     </>

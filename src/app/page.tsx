@@ -20,7 +20,10 @@ import { homeJsonLd, jsonLdScript } from "@/lib/site";
 export default function Home() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdScript(homeJsonLd())} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLdScript(homeJsonLd())}
+      />
       <Preloader />
       <Header />
       <main>
